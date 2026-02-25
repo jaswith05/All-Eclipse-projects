@@ -1,0 +1,7 @@
+cat <<EOF > .gitignore
+.metadata/
+RemoteSystemsTempFiles/
+**/bin/
+**/*.class
+.recommenders/
+EOF
