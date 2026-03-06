@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-04T08:52:35 IST" name="Default suite" finished-at="2026-03-04T08:52:55 IST" duration-ms="19317">
+    <groups>
+    </groups>
+    <test started-at="2026-03-04T08:52:35 IST" name="Default test" finished-at="2026-03-04T08:52:55 IST" duration-ms="19317">
+      <class name="practice.SampleTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:practice.SampleTest@708400f6]" started-at="2026-03-04T08:52:36 IST" name="setup" finished-at="2026-03-04T08:52:43 IST" duration-ms="7832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginAndAddProducts()[pri:0, instance:practice.SampleTest@708400f6]" started-at="2026-03-04T08:52:43 IST" name="loginAndAddProducts" finished-at="2026-03-04T08:52:55 IST" duration-ms="11394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginAndAddProducts -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:practice.SampleTest@708400f6]" started-at="2026-03-04T08:52:55 IST" name="closeBrowser" finished-at="2026-03-04T08:52:55 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- practice.SampleTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

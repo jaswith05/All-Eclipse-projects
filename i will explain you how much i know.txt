@@ -1,0 +1,43 @@
+i will explain you how much i know about selenium and i have started this recently not a pro level yet.. so i want you to tell me or explain me the topics which i havent went to depth or advance level.. so that i can understand the clear picture of this selenium.. i want you to make me advance this topic.. do go suddenly.. ok. just step by step.. just like a lecturer teaches..and dont forget that make me understand everything so clearly.. so now i wll say the topics or concepts which i have known so far..
+
+
+
+first thing i know what is selenium and why we use it conceptul wise.. and i have used esclipse for practice purpose.. so first i have downloaded selenium jar files manually form selenium site and webdrivers for the chrome and edge.. 
+
+
+
+next i have included those jar files in build path of esclipse... and done some basic website testing..Then maven was introduced.. 
+
+by creating a maven project, we will get one extra pom file, in that file just like we downloaded this jar files manually.. we can add dependecies in pom file and run the test on website.. 
+
+we go to the maven repositey site and add required dependencies..
+
+
+
+After this Testng was intoduced.. i know why we use this testng like to test mutiple test cases.. 
+
+i got to know that we can use this testng with maven and without maven.. then
+
+using this test ng i have written some basic codes.. like we use beformethod.. aftermethod and test as annotations.. i donno exactly how these annotations work but by i was thiking them as a syntax to write and run the code, as per its libaries.. 
+
+
+
+i also know some of import packages like WebDriver wait, WebDriver, selenium, and i aslo got to know that we test the web elements using locators like xpath, css selector, id, name, class name.. and so on.. i know only that much locators as of now.. 
+
+
+
+After that if we need to test the data with multiple data entires we use excel file and all..
+
+so i have tried that also. not depth just downloaded the xlsx file.. and for this also we need to add some dependecies.. i do not remember exact names of it..and to read csv file we need to add csv reader dependency and in the main code we need to move the file to src/resources something like that for best practices.. after adding the file location in the code.. it will acess and read the data.. for that also we need some workbook or something like that package.. i dont know exactly.. and i aslo didnt underand how to wirte the code to read the data form the file.. my mam has wirtten sepereate code for workbook to read the file and i have experimented and wrote the code in same file and which has worked.. but i didnt undertand the code i just copy pasted it.. 
+
+
+
+now after completion of excel file test i have not practiced but just looked in to the code of jdbc like entering the data from jdbc.. i got to know that there are some dependencies we need to add , i dont have much clarity since i havent practiced on this much.. and in the main code they have wirtten something like connecton and give the root username and password with connection syntax. i donno how to read the data form that.. i didnt closey look in to that..
+
+
+
+and recently my mam came to next topic that is api testing.. i got to know that what is api and why it is used.. like api is and bridge bettween user and sever.. like if user sends a requrst to server then.. api transfers that requrest and if server gives response and it transfers that response to the user again.. 
+
+
+
+so now i know only some about this, we use some website called postman in this site i have used a dummy json site like it is given by mam. i dont have any idea about it 
